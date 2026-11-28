@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RemindSync — Automated Invoice & Payment Follow-Ups</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 980px; margin: 0 auto; padding: 32px 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+    .brand { font-size: 1.35rem; font-weight: 700; color: var(--accent); }
+    nav a { margin-left: 20px; text-decoration: none; color: var(--muted); font-size: 0.95rem; }
+    .hero { margin-bottom: 48px; }
+    .hero h1 { font-size: 2.1rem; line-height: 1.25; margin-bottom: 14px; }
+    .hero p { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 52px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+    .price { font-size: 1.7rem; font-weight: 700; margin: 10px 0 14px; color: var(--accent); }
+    .price span { font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+    ul { padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
+    li { margin-bottom: 8px; }
+    section.policy { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    section.policy h2 { font-size: 1.2rem; margin-bottom: 10px; }
+    section.policy p { color: var(--muted); font-size: 0.95rem; margin-bottom: 8px; }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding: 28px 0 12px; border-top: 1px solid var(--border); margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">RemindSync</div>
+      <nav>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#policies">Policies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>Automated Payment Reminders for Indian Businesses</h1>
+      <p>Track invoice due dates, sync billing records, and send scheduled payment follow-ups via email, WhatsApp, and automated one-way voice alerts.</p>
+    </div>
+
+    <div id="pricing" class="grid">
+      <div class="card">
+        <h3>Starter</h3>
+        <div class="price">&#8377;500 <span>/ month</span></div>
+        <ul>
+          <li>Unlimited email payment reminders</li>
+          <li>Invoice &amp; due-date tracking dashboard</li>
+          <li>Standard support</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Plus</h3>
+        <div class="price">&#8377;1,999 <span>/ month</span></div>
+        <ul>
+          <li>Unlimited email reminders</li>
+          <li>Up to 500 WhatsApp messages / month</li>
+          <li>Due-date &amp; overdue summary alerts</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Pro</h3>
+        <div class="price">&#8377;3,999 <span>/ month</span></div>
+        <ul>
+          <li>Unlimited email reminders</li>
+          <li>Up to 500 WhatsApp messages / month</li>
+          <li>Up to 150 one-way voice calls / month</li>
+        </ul>
+      </div>
+    </div>
+
+    <section id="about" class="policy">
+      <h2>About RemindSync</h2>
+      <p>RemindSync is a workflow and payment follow-up software tool designed to help small and medium businesses organize invoice schedules and send timely reminders to customers.</p>
+    </section>
+
+    <section id="policies" class="policy">
+      <h2>Terms, Privacy &amp; Refund Policy</h2>
+      <p><strong>Privacy Policy:</strong> Customer contact records and invoice details are used strictly to deliver requested reminder notifications and are not sold to third parties.</p>
+      <p><strong>Terms of Service:</strong> Subscriptions are billed monthly in advance. Monthly messaging and call quotas apply per active billing cycle.</p>
+      <p><strong>Refund &amp; Cancellation:</strong> You may cancel renewal before the next billing cycle. Fees for already-consumed monthly messaging or call quotas are non-refundable unless a service failure prevents delivery.</p>
+    </section>
+
+    <section id="contact" class="policy">
+      <h2>Contact Us</h2>
+      <p>Email: support@remindsync.in</p>
+      <p>Location: Bengaluru, Karnataka, India</p>
+    </section>
+
+    <footer>
+      &copy; 2026 RemindSync. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
